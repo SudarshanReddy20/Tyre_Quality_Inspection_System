@@ -36,7 +36,7 @@ To set up and run the tire quality inspection model, follow these steps:
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/YAjayReddy/Tire_Quality_Inspection_System
+   git clone https://github.com/SudarshanReddy20/Tyre_Quality_Inspection_System
    cd tire-quality-inspection
    ```
 
@@ -103,8 +103,8 @@ This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) f
 
 For questions or support, please contact:
 
-- Email: ajayreddyyamala@gmail.com
-- GitHub: https://github.com/YAjayReddy
+- Email: sudarshanreddymedapati@gmail.com
+- GitHub: https://github.com/SudarshanReddy20
 
 ## Acknowledgments
 
